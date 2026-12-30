@@ -1,0 +1,40 @@
+* { box-sizing: border-box }
+body { margin: 0 auto; max-width: 1140px; padding: 32px 5% 50px; background: #f5f6ef; color: #143f3b; font: 16px "Segoe UI", sans-serif }
+header { padding: 32px 4%; border-radius: 24px; background: #ccece4 url('/mountains.svg') right bottom / auto 100% no-repeat; overflow: hidden }
+header div, h2, button, li, i, .search { display: flex; align-items: center }
+header div { font-weight: 650; gap: 9px }
+h1 { font: bold clamp(36px,5vw,58px) Georgia; letter-spacing: -2px; margin: 14px 0 8px }
+main { display: grid; grid-template-columns: 38% 1fr; align-items: start; gap: 4%; margin-top: 28px }
+form { border-radius: 20px; background: #fff; padding: 26px; border: 1px solid #d9e2db }
+fieldset, ol { padding: 0; margin: 0; border: none; min-width: 0 }
+h2 { margin: 0 0 20px; font-size: 24px; gap: 12px; letter-spacing: -.6px }
+label { display: block; font-weight: 650; font-size: 15px; margin-bottom: 19px }
+small { float: right; font-weight: 400; color: #627770 }
+input, button { border: 1px solid #cbd8d1; width: 100%; padding: 13px 14px; font: 16px "Segoe UI", sans-serif; border-radius: 11px; color: inherit; background: white }
+label input { margin-top: 7px }
+button { color: white; border: none; background: #12685d; justify-content: center; gap: 6px; cursor: pointer; font-weight: 650 }
+button:hover { background: #0c534a }
+button:disabled { opacity: .6 }
+:focus-visible { outline: 3px solid #e48b50; outline-offset: 2px }
+section { min-width: 0; padding-top: 12px }
+span { font-size: 15px; background: #d4eae2; border-radius: 25px; padding: 4px 11px }
+.search { position: relative }
+.search svg { position: absolute; left: 15px; color: #55716b }
+.search input { padding-left: 44px }
+ol { margin-top: 16px }
+li { gap: 15px; padding: 16px 2px; border-bottom: 1px solid #d2ddd6; color: #516963; font-size: 15px; overflow-wrap: anywhere }
+i { flex: none; width: 46px; height: 46px; border-radius: 50%; background: #ffdec3; color: #a64424; justify-content: center }
+li:nth-child(even) i { color: #12685d; background: #c9eae1 }
+strong { display: block; font-size: 20px; margin-bottom: 3px; color: #143f3b }
+p { line-height: 1.6 }
+section p { padding: 20px; background: #e6eee7; border-radius: 12px }
+[role=alert] { color: #9e321b }
+@media(max-width:1050px) { header { background-size: 55% auto } }
+@media(max-width:740px) {
+  body { padding-top: 16px }
+  header { padding: 20px; background-size: 65% auto }
+  h1 { max-width: 55%; font-size: 36px }
+  main { display: block; margin-top: 18px }
+  form { padding: 20px }
+  section { margin-top: 14px }
+}
